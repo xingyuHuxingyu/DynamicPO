@@ -158,7 +158,7 @@ For the broader comparison setting, we adopt the reported results of the traditi
 | --- | --- | ---: | ---: |
 | Llama3-8B-Instruct | Vanilla | 0.6232 | 0.6645 |
 | Llama3-8B-Instruct | DynamicPO | 0.7331 | 0.7641 |
-| Qwen2.5-7B-Instruct | Vanilla | 0.5892 | 0.6617 |
+| Qwen2.5-7B-Instruct | Vanilla | 0.5892 | 0.6611 |
 | Qwen2.5-7B-Instruct | DynamicPO | 0.6433 | 0.7359 |
 
 ### 5.3 Paper-Reported Efficiency and Training Dynamics on A100
